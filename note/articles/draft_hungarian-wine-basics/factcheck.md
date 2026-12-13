@@ -19,7 +19,7 @@
 | 13 | ケークフランコシュはビカヴェール（牛の血）の中心 | [Wines of Hungary: Kékfrankos](https://winesofhungary.hu/grape-varieties/black-grape-varieties-red-wine-styles/kekfrankos) | 2026-12-08 | OK |
 | 14 | 甘さの表示 Száraz／Félszáraz／Félédes／Édes | [Hungary Unlocked](https://hungaryunlocked.com/furmint-hungarian-grapes-guide/)／[hungarianwines.eu vocabulary](https://hungarianwines.eu/vocabulary) | 2026-12-08 | OK（糖度の基準値は資料で異なるため、記事には数値を書かない） |
 | 15 | カタカナ読み（サーラズ、フェールエーデシュ、ハールシュレヴェリュー等） | ハンガリー語のつづり（sz＝ス、s＝シュ、á・é は長音） | 2026-12-13 | つづりの規則に合わせた。ネイティブの発音は高橋さんに確認する（要確認） |
-| 16 | 冒頭の「（PR）」表示 | [消費者庁 ステマ告示 運用基準（東京都掲載PDF）](https://www.shouhiseikatu.metro.tokyo.lg.jp/torihiki/hyoji/keihyo/documents/unnyoukijunn.pdf) | 2026-12-13 | 「広告」「PR」等の文言は明瞭な例。末尾だけの表示は不明瞭な例とされるため冒頭に置いた。会社名を書くかは武田さんの判断（運用基準に「広告」だけで足りるとの明記はない） |
+| 16 | 冒頭の「（PR）」表示 | [消費者庁 ステマ告示 運用基準（東京都掲載PDF）](https://www.shouhiseikatu.metro.tokyo.lg.jp/torihiki/hyoji/keihyo/documents/unnyoukijunn.pdf) | 2026-12-13 | 「広告」「PR」等の文言は明瞭な例。末尾だけの表示は不明瞭な例とされるため冒頭に置いた。会社名は出さないと武田さんが決定（12/13）（運用基準に「広告」だけで足りるとの明記はない） |
 | 17 | Peatix のリンク先 | Peatix グループ「経営者交流ハンガリーワイン会」のトップ | 2026-12-13 | ページが開くことを確認。グループ名が記事の読者（30代会社員）とずれる点は要相談 |
 
 ## 確認できなかったもの
