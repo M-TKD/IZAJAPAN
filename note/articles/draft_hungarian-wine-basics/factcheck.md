@@ -1,4 +1,4 @@
-# 事実確認：ハンガリーワインとは？最初の1本の選び方まで3分で
+# 事実確認：【初心者向け】ハンガリーワインとは？最初の1本の選び方
 
 記事内の数字・歴史・制度など、変わり得る主張を1行ずつ確認する。公開直前にもう一度「確認日」を更新する。
 
@@ -14,15 +14,17 @@
 | 8 | トカイ・アスーはハンガリクムに選ばれている | [Hungarikum: Tokaji Aszú](https://hungarikum.hu/en/node/7193)／[ハンガリクム一覧 2026-02-24（PDF）](https://hungarikum.hu/sites/default/files/hungarikumok-lista_2026.02.24.pdf) | 2026-12-08 | OK |
 | 9 | フルミントはトカイの主役で、辛口も造られる | [Wines of Hungary](https://winesofhungary.hu/)／[Wine Folly Hungary guide](https://hungary.guides.winefolly.com/wines/explore/) | 2026-12-08 | OK |
 | 10 | フルミントは酸がしっかりしたタイプが多い | 一般論 | — | 「一般的には〜と言われます」と書いた |
-| 11 | ハールシュレベリューはトカイでフルミントと並んで使われ、名前は「菩提樹の葉」の意味 | [Wikipedia: Hárslevelű](https://en.wikipedia.org/wiki/H%C3%A1rslevel%C5%B1) | 要確認 | 公開前にリンク先で確認する |
+| 11 | ハールシュレヴェリューはトカイでフルミントと組み合わせて使われ、名前は「菩提樹の葉」の意味 | [Wikipedia: Hárslevelű](https://en.wikipedia.org/wiki/H%C3%A1rslevel%C5%B1) | 2026-12-13 | OK（「linden leaf」の意味、トカイでフルミントとブレンドしてアスー等を造ると記載） |
 | 12 | ケークフランコシュは最も多く植えられている黒ぶどうで、ブラウフレンキッシュと同じ | [Wines of Hungary: Kékfrankos](https://winesofhungary.hu/grape-varieties/black-grape-varieties-red-wine-styles/kekfrankos)／[BBJ](https://bbj.hu/budapest/gastronomy/drinks/kekfrankos-continues-its-post-communist-comeback) | 2026-12-08 | OK（面積は資料により約7,150〜8,000ha） |
 | 13 | ケークフランコシュはビカヴェール（牛の血）の中心 | [Wines of Hungary: Kékfrankos](https://winesofhungary.hu/grape-varieties/black-grape-varieties-red-wine-styles/kekfrankos) | 2026-12-08 | OK |
 | 14 | 甘さの表示 Száraz／Félszáraz／Félédes／Édes | [Hungary Unlocked](https://hungaryunlocked.com/furmint-hungarian-grapes-guide/)／[hungarianwines.eu vocabulary](https://hungarianwines.eu/vocabulary) | 2026-12-08 | OK（糖度の基準値は資料で異なるため、記事には数値を書かない） |
-| 15 | カタカナ読み（サーラズ、フェールエーデシュ等） | — | 要確認 | 高橋さんに発音を確認する |
+| 15 | カタカナ読み（サーラズ、フェールエーデシュ、ハールシュレヴェリュー等） | ハンガリー語のつづり（sz＝ス、s＝シュ、á・é は長音） | 2026-12-13 | つづりの規則に合わせた。ネイティブの発音は高橋さんに確認する（要確認） |
+| 16 | 冒頭の「（PR）」表示 | [消費者庁 ステマ告示 運用基準（東京都掲載PDF）](https://www.shouhiseikatu.metro.tokyo.lg.jp/torihiki/hyoji/keihyo/documents/unnyoukijunn.pdf) | 2026-12-13 | 「広告」「PR」等の文言は明瞭な例。末尾だけの表示は不明瞭な例とされるため冒頭に置いた。会社名を書くかは武田さんの判断（運用基準に「広告」だけで足りるとの明記はない） |
+| 17 | Peatix のリンク先 | Peatix グループ「経営者交流ハンガリーワイン会」のトップ | 2026-12-13 | ページが開くことを確認。グループ名が記事の読者（30代会社員）とずれる点は要相談 |
 
 ## 確認できなかったもの
 - 5：一次資料なし → 伝承として表記
-- 11・15：公開前に確認する
+- 15：ネイティブの発音は高橋さんに確認する
 
 ## 本文に入れなかったもの（次回以降の記事で使える）
 - 2013年の規則改正で、アスーの残糖は最低120g/L になり、3・4プットニョシュの区分はなくなった。6プットニョシュの表記は150g/L 以上で使える（[Decanter](https://www.decanter.com/learn/advice/tokaji-sweetness-measured-aszu-430218/)／[Wikipedia: Puttonyos](https://en.wikipedia.org/wiki/Puttonyos)）
