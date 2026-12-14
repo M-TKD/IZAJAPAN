@@ -94,6 +94,6 @@ tags: ["ハンガリーワイン", "ワイン", "ワイン初心者", "白ワイ
 
 <!-- リンク先：Peatix はグループのトップ（個別イベントではない）に utm を付ける -->
 ▶ [次回の日程と申込はこちら（Peatix）](https://peatix.com/group/16532097?utm_source=note&utm_medium=article&utm_content=hungarian-wine-basics)
-▶ [会の雰囲気は Facebook で](https://www.facebook.com/profile.php?id=61586609807143)
+▶ [会の雰囲気は Facebook で](https://www.facebook.com/share/19h16exjmb/?mibextid=wwXIfr)
 
 ※20歳未満の飲酒は法律で禁止されています。
