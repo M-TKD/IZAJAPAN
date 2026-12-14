@@ -92,8 +92,8 @@ tags: ["ハンガリーワイン", "ワイン", "ワイン初心者", "白ワイ
 
 「1本買って試すのは、ちょっと勇気がいる」という方へ。ハンガリーワインを数種類、飲み比べられる会があります。知識ゼロ・ひとり参加でも楽しめます。
 
-<!-- リンク先：Peatix はグループのトップ（個別イベントではない）に utm を付ける。Facebook は URL 確定後に差し替え -->
+<!-- リンク先：Peatix はグループのトップ（個別イベントではない）に utm を付ける -->
 ▶ [次回の日程と申込はこちら（Peatix）](https://peatix.com/group/16532097?utm_source=note&utm_medium=article&utm_content=hungarian-wine-basics)
-▶ 会の雰囲気は Facebook で（リンク準備中）
+▶ [会の雰囲気は Facebook で](https://www.facebook.com/profile.php?id=61586609807143)
 
 ※20歳未満の飲酒は法律で禁止されています。

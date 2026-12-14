@@ -34,6 +34,6 @@ tags: []
 <!-- 導線は Peatix（グループのトップ）と Facebook のみ。utm_content に記事の slug を入れる -->
 ▶ [次回の日程と申込はこちら（Peatix）](https://peatix.com/group/16532097?utm_source=note&utm_medium=article&utm_content=SLUG)
 ▶ ハンガリーワインの基本はこちらの記事から（1本目の URL）
-▶ 会の雰囲気は Facebook で（URL）
+▶ [会の雰囲気は Facebook で](https://www.facebook.com/profile.php?id=61586609807143)
 
 ※20歳未満の飲酒は法律で禁止されています。
