@@ -23,7 +23,7 @@
 | 17 | Peatix のリンク先 | Peatix グループ「経営者交流ハンガリーワイン会」のトップ | 2026-12-13 | ページが開くことを確認。グループトップのままと武田さんが決定（12/13） |
 | 18 | トカイは火山活動でできた土の上の産地。地元では「400の火山の上にある」と言われる | [bor.hu: Tokaj wine district](https://bor.hu/en/tokaji-wine-district/)／[Wikipedia: Tokaj-Hegyalja](https://en.wikipedia.org/wiki/Tokaj-Hegyalja) | 2026-12-15 | OK（「火山性の下層土の上の粘土・レス土壌」と記載） |
 | 19 | ボドログ川とティサ川の秋の霧が貴腐に欠かせない | [bor.hu: Tokaj wine district](https://bor.hu/en/tokaji-wine-district/) | 2026-12-15 | OK（"the autumn mist from the Bodrog and the Tisza is essential for botrytisation"） |
-| 20 | ルイ14世は貴族から贈られたトカイを飲んで「Vinum Regum, Rex Vinorum」と言った | [Wikipedia: Tokaj-Hegyalja](https://en.wikipedia.org/wiki/Tokaj-Hegyalja) | 2026-12-15 | 1703年にラーコーツィ・フェレンツ2世が贈ったと記載。一次資料なしのため引き続き「伝えられています」 |
+| 20 | 1703年ごろ、ラーコーツィ・フェレンツ2世から贈られたトカイを飲んだルイ14世が「Vinum Regum, Rex Vinorum」と言った（ノート名の由来） | [Wikipedia: Tokaj-Hegyalja](https://en.wikipedia.org/wiki/Tokaj-Hegyalja) | 2026-12-15 | 1703年にラーコーツィ・フェレンツ2世が贈ったと記載。一次資料なしのため引き続き「伝えられています」 |
 | 21 | 社会主義の時代に量優先になり、品質と評判が落ちた | [Wikipedia: Hungarian wine](https://en.wikipedia.org/wiki/Hungarian_wine)／[Wikipedia: Tokaj-Hegyalja](https://en.wikipedia.org/wiki/Tokaj-Hegyalja) | 2026-12-15 | OK（"quality was neglected in favour of overcropping…"） |
 | 22 | 1990年以降の投資で復活し「トカイ・ルネサンス」と呼ばれる | [Wikipedia: Tokaj-Hegyalja](https://en.wikipedia.org/wiki/Tokaj-Hegyalja) | 2026-12-15 | OK（"since 1990 … 'Tokaj Renaissance'"） |
 | 23 | 2000年代から畑ごとの辛口フルミントが評価された | [Wikipedia: Hungarian wine](https://en.wikipedia.org/wiki/Hungarian_wine)／[Jancis Robinson: Why Furmint went dry](https://www.jancisrobinson.com/articles/why-furmint-went-dry) | 2026-12-15 | OK（シェプシの Úrágya 2000、2003年にマード村の造り手が続いたと記載。個人名は本文に出さない） |
