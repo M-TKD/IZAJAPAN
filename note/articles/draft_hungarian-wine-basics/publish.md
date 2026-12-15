@@ -2,7 +2,7 @@
 
 ## note の設定
 - タイトル：【初心者向け】ハンガリーワインとは？最初の1本の選び方（27字）
-- 見出し画像：`images/hero.png`（1280×670）
+- 見出し画像：`images/hero.png`（1280×670、12/15に写真版へ差し替え。作り方は note/_tools/compose_hero_photo_hungarian-wine-basics.py）
 - 本文の図解：`images/grapes.png`（「覚えておきたい、ぶどうの名前3つ」の見出し直下）／`images/label-words.png`（「お店で迷ったら、ラベルのこの4語を見る」の見出し直下）
 - 画像の作り直し：`note/_tools/make_images_hungarian-wine-basics.py`（文言を直したら再実行）
 - ハッシュタグ：#ハンガリーワイン #ワイン #ワイン初心者 #白ワイン #トカイ #フルミント #ワイン会
