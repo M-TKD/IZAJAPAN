@@ -54,7 +54,7 @@ ctext(d,(90,310),'ハンガリーワインとは？',F('serif600.ttf',66),WHITE,
 ctext(d,(90,395),'最初の1本の選び方',F('serif600.ttf',52),GOLD,'lm')
 d.line([90*S,455*S,560*S,455*S],fill=GOLD,width=2*S)
 ctext(d,(90,500),'甘口の名酒トカイと、ふだん飲みの辛口フルミント',F('sans400.ttf',26),WHITE,'lm')
-ctext(d,(90,590),'ハンガリーワインのこと',F('sans400.ttf',22),(230,210,190),'lm')
+ctext(d,(90,590),'ハンガリーワイン｜王のワイン、ワインの王',F('sans400.ttf',22),(230,210,190),'lm')
 finish(im,W,H,'hero.png')
 
 # ---- grapes diagram 1280x720
