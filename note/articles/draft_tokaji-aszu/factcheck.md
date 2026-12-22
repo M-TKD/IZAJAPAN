@@ -23,7 +23,7 @@
 | 16 | サモロドニは房ごと使い、名は「そのまま育った」の意。辛口もある | [Wikipedia: Tokaji](https://en.wikipedia.org/wiki/Tokaji)／[wein.plus: Szamorodni](https://glossary.wein.plus/szamorodni) | 意味はOK。辛口の存在は wein.plus で要確認 |
 | 17 | 冷やして小さめのグラス、デザート・ブルーチーズ・フォアグラ | 一般論 | 「一般的には」「よく挙げられます」と書いた。温度の数値は書かない |
 | 19 | 貴腐ワインはトカイが発祥の地とも言われる。ドイツのラインで意図的に貴腐を造るのは1775年ごろ | [Decanter: History of wine in 100 bottles – Tokaji 1571](https://www.decanter.com/learn/history-of-wine-in-100-bottles-tokaji-1571-266308/) | Decanter は "may have been the first"、1571年の記録は「意図的に貴腐ぶどうを摘んだ最初」を示唆、ラインは1775年と記載。Wikipedia: Tokaji には「最初」の記述なし。断定できないため本文は「〜とも言われています」。タイトルの「発祥の地」は武田さんの案（12/22） |
-| 18 | 冒頭PR表示・末尾にIZA主催・20歳未満表示 | 第1記事と同じ（2026-12-16 武田さん決定） | OK |
+| 18 | 冒頭「【PR】この記事は広告を含みます。」・末尾にIZA主催・20歳未満表示 | [消費者庁 運用基準（東京都掲載PDF）](https://www.shouhiseikatu.metro.tokyo.lg.jp/torihiki/hyoji/keihyo/documents/unnyoukijunn.pdf)：「広告」「PR」は明瞭な表示の例 | OK（2026-12-22 武田さん決定で短い文に変更） |
 
 ## 本文に入れなかったもの
 - LP の取扱銘柄「トカイアスー 6プットニョシュ 2018 Gotzワイナリー」。味の説明は IZA の確認が取れていないため入れていない。作り手インタビュー（計画 #6）で使う
