@@ -4,6 +4,8 @@
 
 | # | 記事内の主張 | 出典（URL） | 結果 |
 |---|---|---|---|
+| 21 | 貴腐はボトリティス・シネレア（カビ）。皮に小さな傷をあけ水分が蒸発、最大6割ほど軽くなり糖・酸・香りが凝縮。湿ったままだと灰色かび | [Wikipedia: Noble rot](https://en.wikipedia.org/wiki/Noble_rot) | OK（"penetrates the grape skins"／"microscopic wounds"／"up to 60%"／grey rot）。武田さんの「細菌」はカビと訂正して書いた |
+| 22 | 朝の霧と昼の乾燥で貴腐になる。トカイではボドログ川・ティサ川の秋の霧 | 第1記事 factcheck #19（bor.hu）／Wikipedia: Noble rot（感染後に乾くと貴腐） | 朝霧と昼の晴れの組み合わせは一般的な説明として「一般的には〜と言われます」 |
 | 20 | 「200年ほど早い」（1570年代と1775年の差） | #19 と #13 から計算 | OK |
 | 1 | 慣れた摘み手でも1日に摘めるアスーは10kgに届かない | [Decanter: Tokaji sweetness](https://www.decanter.com/learn/advice/tokaji-sweetness-measured-aszu-430218/) | OK（"under 10kg per day"）。「言われます」と書いた |
 | 2 | 貴腐がうまく育つのは10年に3回ほど | 第1記事 factcheck #24（Wikipedia: Hungarian wine） | OK |
